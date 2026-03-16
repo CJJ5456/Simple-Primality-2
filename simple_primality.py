@@ -1,12 +1,26 @@
 """
 Filename: simple_primality.py
-Author: <NAME>
+Author: <Givens,CJ>
 Created: <DATE>
 Instructor: Holtslander
 """
 
 def prime():
-    # Write your code here
+    num = int(input("Enter a number:\n"))
+    
+    is_prime = True
+
+    if num <= 1:
+        is_prime = False
+    else:
+        for i in range(2, num):
+            if num % i == 0:
+                is_prime = False
+
+    if is_prime:
+        print("That number is prime.")
+    else:
+        print("That number is not prime.")
 
 
 # You should not need to change any code below this point
